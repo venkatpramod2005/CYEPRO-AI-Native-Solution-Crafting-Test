@@ -1,0 +1,9 @@
+{
+  "_description": "Sample rule: Force all critical events to NOW regardless of fatigue",
+  "ruleName": "force-critical-now",
+  "ruleType": "FORCE_NOW",
+  "conditionJson": "{\"event_type\": \"critical\"}",
+  "actionJson": "{\"decision\": \"NOW\"}",
+  "enabled": true,
+  "priority": 1
+}

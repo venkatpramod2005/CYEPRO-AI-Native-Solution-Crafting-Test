@@ -1,0 +1,9 @@
+{
+  "_description": "Sample rule: Suppress promotions during nighttime hours (22:00 to 08:00)",
+  "ruleName": "suppress-night-promotions",
+  "ruleType": "SUPPRESS",
+  "conditionJson": "{\"event_type\": \"promotion\", \"hour_range\": [22, 8]}",
+  "actionJson": "{\"decision\": \"NEVER\"}",
+  "enabled": true,
+  "priority": 10
+}
